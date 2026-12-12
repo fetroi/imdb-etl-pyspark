@@ -4,6 +4,7 @@ imdb-data/
 
 # Результати роботи Spark
 imdb-results/
+imdb-parquet/
 spark-warehouse/
 metastore_db/
 derby.log
