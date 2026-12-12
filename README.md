@@ -5,7 +5,7 @@
 
 ## Опис
 ETL-конвеєр для відкритих наборів даних IMDb (https://datasets.imdbws.com/):
-- **Extract** – завантаження 7 файлів `.tsv.gz` і читання їх у Spark DataFrame зі схемами;
+- **Extract** – завантаження 7 файлів `.tsv.gz`, читання їх у Spark DataFrame зі схемами та збереження у проміжний шар Parquet (`imdb-parquet/`);
 - **Transform** – фільтрація, з'єднання, агрегування та віконні функції (DataFrame API і Spark SQL);
 - **Load** – запис результатів кожного завдання у TSV (`imdb-results/`).
 
@@ -24,6 +24,7 @@ ETL-конвеєр для відкритих наборів даних IMDb (htt
 notebooks/LR4_Kyrychenko_IMDb_ETL.ipynb   – ноутбук з ETL-конвеєром
 requirements.txt                          – залежності
 imdb-data/      (не в репозиторії)        – вхідні дані IMDb
+imdb-parquet/   (не в репозиторії)        – проміжний шар Parquet
 imdb-results/   (не в репозиторії)        – результати завдань
 ```
 
